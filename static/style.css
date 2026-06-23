@@ -1,0 +1,89 @@
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+    margin:0;
+}
+
+nav{
+    background:#1e293b;
+    color:white;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+input,
+select,
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.income{
+    border-top:6px solid green;
+}
+
+.expense{
+    border-top:6px solid red;
+}
+
+.balance{
+    border-top:6px solid blue;
+}
+
+table{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+.message{
+    background:#dcfce7;
+    color:green;
+    padding:10px;
+    margin-bottom:20px;
+}

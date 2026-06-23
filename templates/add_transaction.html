@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Add Transaction</h1>
+
+<form method="POST">
+
+    <input type="number"
+           step="0.01"
+           name="amount"
+           placeholder="Amount"
+           required>
+
+    <input type="text"
+           name="category"
+           placeholder="Category"
+           required>
+
+    <select name="type">
+
+        <option>Income</option>
+        <option>Expense</option>
+
+    </select>
+
+    <button>Add</button>
+
+</form>
+
+{% endblock %}
